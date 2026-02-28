@@ -1,0 +1,40 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.so
+build/
+dist/
+
+# Training data (large files)
+kifu/学習関連/
+kifu/extracted/
+kifu/*.hcpe
+*.bin
+*.rar
+*.7z
+
+# Models (large files)
+models/*.pth
+models/*.onnx
+
+# Logs
+logs/*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Compiled binaries
+YaneuraOu/source/YaneuraOu-by-gcc
+YaneuraOu/obj/
+
+# Git submodules (cloned repos have their own .git)
+YaneuraOu/.git
+DeepLearningShogi/.git
